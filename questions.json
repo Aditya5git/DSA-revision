@@ -1,0 +1,3893 @@
+[
+ {
+  "id": "array-and-2d-array-1",
+  "topic": "Array and 2D Array",
+  "num": 1,
+  "title": "Kadanes Algorithm",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/problems/kadanes-algorithm-1587115620/1",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "array-and-2d-array-2",
+  "topic": "Array and 2D Array",
+  "num": 2,
+  "title": "Pascals Triangle",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/pascals-triangle/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "array-and-2d-array-3",
+  "topic": "Array and 2D Array",
+  "num": 3,
+  "title": "Majority Element",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/majority-element/description/",
+  "tags": [
+   "Voting-Algo"
+  ],
+  "important": false
+ },
+ {
+  "id": "array-and-2d-array-4",
+  "topic": "Array and 2D Array",
+  "num": 4,
+  "title": "Zigzag Conversion",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/zigzag-conversion/description/",
+  "tags": [
+   "new"
+  ],
+  "important": false
+ },
+ {
+  "id": "array-and-2d-array-5",
+  "topic": "Array and 2D Array",
+  "num": 5,
+  "title": "Max Consecutive Ones",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/max-consecutive-ones/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "array-and-2d-array-6",
+  "topic": "Array and 2D Array",
+  "num": 6,
+  "title": "CSES 1069",
+  "platform": "cses.fi",
+  "url": "https://cses.fi/problemset/task/1069",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "array-and-2d-array-7",
+  "topic": "Array and 2D Array",
+  "num": 7,
+  "title": "Friends Of Appropriate Ages",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/friends-of-appropriate-ages/",
+  "tags": [
+   "Frequency Array"
+  ],
+  "important": false
+ },
+ {
+  "id": "array-and-2d-array-8",
+  "topic": "Array and 2D Array",
+  "num": 8,
+  "title": "Valid Palindrome Ii",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/valid-palindrome-ii/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "array-and-2d-array-9",
+  "topic": "Array and 2D Array",
+  "num": 9,
+  "title": "Range Sum Query Immutable",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/range-sum-query-immutable/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "array-and-2d-array-10",
+  "topic": "Array and 2D Array",
+  "num": 10,
+  "title": "Two Sum",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/two-sum/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "array-and-2d-array-11",
+  "topic": "Array and 2D Array",
+  "num": 11,
+  "title": "Two Sum Ii Input Array Is Sorted",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "array-and-2d-array-12",
+  "topic": "Array and 2D Array",
+  "num": 12,
+  "title": "3sum",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/3sum/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "array-and-2d-array-13",
+  "topic": "Array and 2D Array",
+  "num": 13,
+  "title": "4sum",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/4sum/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "array-and-2d-array-14",
+  "topic": "Array and 2D Array",
+  "num": 14,
+  "title": "LintCode 3691",
+  "platform": "lintcode.com",
+  "url": "https://www.lintcode.com/problem/3691/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "array-and-2d-array-15",
+  "topic": "Array and 2D Array",
+  "num": 15,
+  "title": "Sort Colors",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/sort-colors/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "array-and-2d-array-16",
+  "topic": "Array and 2D Array",
+  "num": 16,
+  "title": "First Element Occurring K Times Array",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/first-element-occurring-k-times-array/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "array-and-2d-array-17",
+  "topic": "Array and 2D Array",
+  "num": 17,
+  "title": "Max Distance Between Same Elements",
+  "platform": "GFG",
+  "url": "https://practice.geeksforgeeks.org/problems/max-distance-between-same-elements/1",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "array-and-2d-array-18",
+  "topic": "Array and 2D Array",
+  "num": 18,
+  "title": "Maximum Difference Between Two Elements",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/maximum-difference-between-two-elements/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "array-and-2d-array-19",
+  "topic": "Array and 2D Array",
+  "num": 19,
+  "title": "In First But Second",
+  "platform": "GFG",
+  "url": "https://practice.geeksforgeeks.org/problems/in-first-but-second5423/1",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "array-and-2d-array-20",
+  "topic": "Array and 2D Array",
+  "num": 20,
+  "title": "Maximum Product Subarray",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/maximum-product-subarray/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "array-and-2d-array-22",
+  "topic": "Array and 2D Array",
+  "num": 22,
+  "title": "Move Zeroes",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/move-zeroes/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "array-and-2d-array-23",
+  "topic": "Array and 2D Array",
+  "num": 23,
+  "title": "Best Time To Buy And Sell Stock",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "array-and-2d-array-24",
+  "topic": "Array and 2D Array",
+  "num": 24,
+  "title": "Find Pivot Index",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/find-pivot-index/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "array-and-2d-array-25",
+  "topic": "Array and 2D Array",
+  "num": 25,
+  "title": "Running Sum Of 1d Array",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/running-sum-of-1d-array/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "array-and-2d-array-26",
+  "topic": "Array and 2D Array",
+  "num": 26,
+  "title": "Longest Distinct Characters In String",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/problems/longest-distinct-characters-in-string5848/1",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "array-and-2d-array-27",
+  "topic": "Array and 2D Array",
+  "num": 27,
+  "title": "Union Of Two Sorted Arrays",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/problems/union-of-two-sorted-arrays-1587115621/1",
+  "tags": [
+   "new"
+  ],
+  "important": false
+ },
+ {
+  "id": "array-and-2d-array-28",
+  "topic": "Array and 2D Array",
+  "num": 28,
+  "title": "Rotate Array",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/rotate-array/description/",
+  "tags": [
+   "new"
+  ],
+  "important": false
+ },
+ {
+  "id": "array-and-2d-array-29",
+  "topic": "Array and 2D Array",
+  "num": 29,
+  "title": "Rearrange Array Elements By Sign",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/rearrange-array-elements-by-sign/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "array-and-2d-array-30",
+  "topic": "Array and 2D Array",
+  "num": 30,
+  "title": "Next Permutation",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/next-permutation/description/",
+  "tags": [
+   "new",
+   "Imp"
+  ],
+  "important": true
+ },
+ {
+  "id": "array-and-2d-array-31",
+  "topic": "Array and 2D Array",
+  "num": 31,
+  "title": "Leaders In An Array",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/problems/leaders-in-an-array-1587115620/1",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "array-and-2d-array-32",
+  "topic": "Array and 2D Array",
+  "num": 32,
+  "title": "Set Matrix Zeroes",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/set-matrix-zeroes/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "array-and-2d-array-33",
+  "topic": "Array and 2D Array",
+  "num": 33,
+  "title": "Rotate Image",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/rotate-image/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "array-and-2d-array-34",
+  "topic": "Array and 2D Array",
+  "num": 34,
+  "title": "Missing Number",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/missing-number/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "array-and-2d-array-35",
+  "topic": "Array and 2D Array",
+  "num": 35,
+  "title": "Number Of Sub Arrays Of Size K And Average Greater Than Or Equal To Threshold",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "array-and-2d-array-37",
+  "topic": "Array and 2D Array",
+  "num": 37,
+  "title": "Maximal Rectangle",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/maximal-rectangle/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "array-and-2d-array-38",
+  "topic": "Array and 2D Array",
+  "num": 38,
+  "title": "Greatest Sum Divisible By Three",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/greatest-sum-divisible-by-three/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "array-and-2d-array-39",
+  "topic": "Array and 2D Array",
+  "num": 39,
+  "title": "First Missing Positive",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/first-missing-positive/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "array-and-2d-array-40",
+  "topic": "Array and 2D Array",
+  "num": 40,
+  "title": "Find All Duplicates In An Array",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/find-all-duplicates-in-an-array/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "array-and-2d-array-41",
+  "topic": "Array and 2D Array",
+  "num": 41,
+  "title": "Find All Numbers Disappeared In An Array",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "array-and-2d-array-42",
+  "topic": "Array and 2D Array",
+  "num": 42,
+  "title": "Container With Most Water",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/container-with-most-water/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "array-and-2d-array-43",
+  "topic": "Array and 2D Array",
+  "num": 43,
+  "title": "Product Of Array Except Self",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/product-of-array-except-self/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "array-and-2d-array-44",
+  "topic": "Array and 2D Array",
+  "num": 44,
+  "title": "Queries On A Matrix",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/problems/queries-on-a-matrix0443/1",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "array-and-2d-array-45",
+  "topic": "Array and 2D Array",
+  "num": 45,
+  "title": "Trapping Rain Water",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/trapping-rain-water/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "array-and-2d-array-46",
+  "topic": "Array and 2D Array",
+  "num": 46,
+  "title": "Maximum Sum Circular Subarray",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/maximum-sum-circular-subarray/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "recursion-and-backtracking-1",
+  "topic": "Recursion And Backtracking",
+  "num": 1,
+  "title": "Power Of Four",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/power-of-four/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "recursion-and-backtracking-2",
+  "topic": "Recursion And Backtracking",
+  "num": 2,
+  "title": "Power Of Two",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/power-of-two/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "recursion-and-backtracking-3",
+  "topic": "Recursion And Backtracking",
+  "num": 3,
+  "title": "Powx N",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/powx-n/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "recursion-and-backtracking-4",
+  "topic": "Recursion And Backtracking",
+  "num": 4,
+  "title": "Valid Palindrome",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/valid-palindrome/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "recursion-and-backtracking-5",
+  "topic": "Recursion And Backtracking",
+  "num": 5,
+  "title": "Combination Sum",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/combination-sum/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "recursion-and-backtracking-6",
+  "topic": "Recursion And Backtracking",
+  "num": 6,
+  "title": "Generate Parentheses",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/generate-parentheses/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "recursion-and-backtracking-7",
+  "topic": "Recursion And Backtracking",
+  "num": 7,
+  "title": "Subset Sums",
+  "platform": "GFG",
+  "url": "https://practice.geeksforgeeks.org/problems/subset-sums2234/1",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "recursion-and-backtracking-8",
+  "topic": "Recursion And Backtracking",
+  "num": 8,
+  "title": "Combination Sum Ii",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/combination-sum-ii/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "recursion-and-backtracking-9",
+  "topic": "Recursion And Backtracking",
+  "num": 9,
+  "title": "Combination Sum Iii",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/combination-sum-iii/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "recursion-and-backtracking-10",
+  "topic": "Recursion And Backtracking",
+  "num": 10,
+  "title": "Tower Of Hanoi",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/problems/tower-of-hanoi-1587115621/1",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "recursion-and-backtracking-11",
+  "topic": "Recursion And Backtracking",
+  "num": 11,
+  "title": "LintCode 169",
+  "platform": "lintcode.com",
+  "url": "https://www.lintcode.com/problem/169/",
+  "tags": [
+   "Return tower of hanoi"
+  ],
+  "important": false
+ },
+ {
+  "id": "recursion-and-backtracking-12",
+  "topic": "Recursion And Backtracking",
+  "num": 12,
+  "title": "Permutations",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/permutations/",
+  "tags": [
+   "Must try"
+  ],
+  "important": false
+ },
+ {
+  "id": "recursion-and-backtracking-13",
+  "topic": "Recursion And Backtracking",
+  "num": 13,
+  "title": "Subsets",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/subsets/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "recursion-and-backtracking-14",
+  "topic": "Recursion And Backtracking",
+  "num": 14,
+  "title": "Letter Combinations Of A Phone Number",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/letter-combinations-of-a-phone-number/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "recursion-and-backtracking-15",
+  "topic": "Recursion And Backtracking",
+  "num": 15,
+  "title": "Sum Of All Subset Xor Totals",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/sum-of-all-subset-xor-totals/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "recursion-and-backtracking-16",
+  "topic": "Recursion And Backtracking",
+  "num": 16,
+  "title": "Subset Sums",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/problems/subset-sums2234/1",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "recursion-and-backtracking-17",
+  "topic": "Recursion And Backtracking",
+  "num": 17,
+  "title": "Combination Sum Iv",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/combination-sum-iv/description/",
+  "tags": [
+   "DP"
+  ],
+  "important": false
+ },
+ {
+  "id": "recursion-and-backtracking-18",
+  "topic": "Recursion And Backtracking",
+  "num": 18,
+  "title": "Sudoku Solver",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/sudoku-solver/",
+  "tags": [
+   "hard"
+  ],
+  "important": false
+ },
+ {
+  "id": "recursion-and-backtracking-19",
+  "topic": "Recursion And Backtracking",
+  "num": 19,
+  "title": "Find The Winner Of The Circular Game",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/find-the-winner-of-the-circular-game/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "recursion-and-backtracking-20",
+  "topic": "Recursion And Backtracking",
+  "num": 20,
+  "title": "N Queens",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/n-queens/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "recursion-and-backtracking-21",
+  "topic": "Recursion And Backtracking",
+  "num": 21,
+  "title": "Palindrome Partitioning",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/palindrome-partitioning/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "recursion-and-backtracking-22",
+  "topic": "Recursion And Backtracking",
+  "num": 22,
+  "title": "Rat In A Maze Problem",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/problems/rat-in-a-maze-problem/1",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "recursion-and-backtracking-23",
+  "topic": "Recursion And Backtracking",
+  "num": 23,
+  "title": "Word Search",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/word-search/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "recursion-and-backtracking-24",
+  "topic": "Recursion And Backtracking",
+  "num": 24,
+  "title": "Subsets Ii",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/subsets-ii/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "recursion-and-backtracking-25",
+  "topic": "Recursion And Backtracking",
+  "num": 25,
+  "title": "N Queens Ii",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/n-queens-ii/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "recursion-and-backtracking-26",
+  "topic": "Recursion And Backtracking",
+  "num": 26,
+  "title": "Count Good Numbers",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/count-good-numbers/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "recursion-and-backtracking-27",
+  "topic": "Recursion And Backtracking",
+  "num": 27,
+  "title": "Sort A Stack",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/problems/sort-a-stack/1",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "recursion-and-backtracking-28",
+  "topic": "Recursion And Backtracking",
+  "num": 28,
+  "title": "String To Integer Atoi",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/string-to-integer-atoi/description/",
+  "tags": [
+   "good implementation"
+  ],
+  "important": false
+ },
+ {
+  "id": "recursion-and-backtracking-29",
+  "topic": "Recursion And Backtracking",
+  "num": 29,
+  "title": "All Unique Permutations",
+  "platform": "interviewbit.com",
+  "url": "https://www.interviewbit.com/problems/all-unique-permutations/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "recursion-and-backtracking-30",
+  "topic": "Recursion And Backtracking",
+  "num": 30,
+  "title": "Kth Permutation Sequence",
+  "platform": "interviewbit.com",
+  "url": "https://www.interviewbit.com/problems/kth-permutation-sequence/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "recursion-and-backtracking-31",
+  "topic": "Recursion And Backtracking",
+  "num": 31,
+  "title": "Restore Ip Addresses",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/restore-ip-addresses/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "recursion-and-backtracking-32",
+  "topic": "Recursion And Backtracking",
+  "num": 32,
+  "title": "Word Break Ii",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/word-break-ii/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "recursion-and-backtracking-33",
+  "topic": "Recursion And Backtracking",
+  "num": 33,
+  "title": "Count Numbers With Unique Digits",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/count-numbers-with-unique-digits/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "sorting-1",
+  "topic": "Sorting",
+  "num": 1,
+  "title": "Squares Of A Sorted Array",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/squares-of-a-sorted-array/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "sorting-2",
+  "topic": "Sorting",
+  "num": 2,
+  "title": "Merge Sorted Array",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/merge-sorted-array/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "sorting-3",
+  "topic": "Sorting",
+  "num": 3,
+  "title": "Merge Intervals",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/merge-intervals/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "sorting-4",
+  "topic": "Sorting",
+  "num": 4,
+  "title": "Sort Characters By Frequency",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/sort-characters-by-frequency/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "sorting-5",
+  "topic": "Sorting",
+  "num": 5,
+  "title": "Largest Number",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/largest-number/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "sorting-6",
+  "topic": "Sorting",
+  "num": 6,
+  "title": "How Many Numbers Are Smaller Than The Current Number",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/how-many-numbers-are-smaller-than-the-current-number/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "sorting-7",
+  "topic": "Sorting",
+  "num": 7,
+  "title": "Monk And Nice Strings 3",
+  "platform": "hackerearth.com",
+  "url": "https://www.hackerearth.com/practice/algorithms/sorting/insertion-sort/practice-problems/algorithm/monk-and-nice-strings-3/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "sorting-8",
+  "topic": "Sorting",
+  "num": 8,
+  "title": "Sort An Array",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/sort-an-array/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "sorting-9",
+  "topic": "Sorting",
+  "num": 9,
+  "title": "Inversion Of Array",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/problems/inversion-of-array-1587115620/1",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "sorting-10",
+  "topic": "Sorting",
+  "num": 10,
+  "title": "Maximum Sum Of Building Speed 00ab",
+  "platform": "hackerearth.com",
+  "url": "https://www.hackerearth.com/practice/algorithms/sorting/merge-sort/practice-problems/algorithm/maximum-sum-of-building-speed-00ab8996/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "sorting-11",
+  "topic": "Sorting",
+  "num": 11,
+  "title": "Kth Largest Element In An Array",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/kth-largest-element-in-an-array/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "sorting-12",
+  "topic": "Sorting",
+  "num": 12,
+  "title": "Sorting 2d Vector In C Set 1 By Row And Column",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/sorting-2d-vector-in-c-set-1-by-row-and-column/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "sorting-13",
+  "topic": "Sorting",
+  "num": 13,
+  "title": "Rotate Array By N Elements",
+  "platform": "GFG",
+  "url": "https://practice.geeksforgeeks.org/problems/rotate-array-by-n-elements-1587115621/1",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "sorting-14",
+  "topic": "Sorting",
+  "num": 14,
+  "title": "Reverse Pairs",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/reverse-pairs/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "sorting-15",
+  "topic": "Sorting",
+  "num": 15,
+  "title": "Codeforces 632/C",
+  "platform": "codeforces.com",
+  "url": "https://codeforces.com/problemset/problem/632/C",
+  "tags": [
+   "largest number variation"
+  ],
+  "important": false
+ },
+ {
+  "id": "linked-list-1",
+  "topic": "Linked List",
+  "num": 1,
+  "title": "Linked List Insertion",
+  "platform": "GFG",
+  "url": "https://practice.geeksforgeeks.org/problems/linked-list-insertion-1587115620/1",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "linked-list-2",
+  "topic": "Linked List",
+  "num": 2,
+  "title": "Count Nodes Of Linked List",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/problems/count-nodes-of-linked-list/1",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "linked-list-3",
+  "topic": "Linked List",
+  "num": 3,
+  "title": "Middle Of The Linked List",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/middle-of-the-linked-list/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "linked-list-4",
+  "topic": "Linked List",
+  "num": 4,
+  "title": "Reverse Linked List",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/reverse-linked-list/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "linked-list-5",
+  "topic": "Linked List",
+  "num": 5,
+  "title": "Remove Nth Node From End Of List",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/remove-nth-node-from-end-of-list/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "linked-list-6",
+  "topic": "Linked List",
+  "num": 6,
+  "title": "Delete Node In A Linked List",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/delete-node-in-a-linked-list/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "linked-list-7",
+  "topic": "Linked List",
+  "num": 7,
+  "title": "Linked List Cycle",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/linked-list-cycle/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "linked-list-8",
+  "topic": "Linked List",
+  "num": 8,
+  "title": "Linked List Cycle Ii",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/linked-list-cycle-ii/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "linked-list-9",
+  "topic": "Linked List",
+  "num": 9,
+  "title": "Add Two Numbers Represented By Linked Lists",
+  "platform": "GFG",
+  "url": "https://practice.geeksforgeeks.org/problems/add-two-numbers-represented-by-linked-lists/1",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "linked-list-10",
+  "topic": "Linked List",
+  "num": 10,
+  "title": "Merge Two Sorted Lists",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/merge-two-sorted-lists/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "linked-list-11",
+  "topic": "Linked List",
+  "num": 11,
+  "title": "Palindrome Linked List",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/palindrome-linked-list/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "linked-list-12",
+  "topic": "Linked List",
+  "num": 12,
+  "title": "Reorder List",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/reorder-list/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "linked-list-13",
+  "topic": "Linked List",
+  "num": 13,
+  "title": "Add Two Numbers Ii",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/add-two-numbers-ii/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "linked-list-14",
+  "topic": "Linked List",
+  "num": 14,
+  "title": "Intersection Of Two Linked Lists",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/intersection-of-two-linked-lists",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "linked-list-15",
+  "topic": "Linked List",
+  "num": 15,
+  "title": "Remove Duplicates From A Sorted Linked List",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/remove-duplicates-from-a-sorted-linked-list/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "linked-list-16",
+  "topic": "Linked List",
+  "num": 16,
+  "title": "Swap Nodes In Pairs",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/swap-nodes-in-pairs/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "linked-list-17",
+  "topic": "Linked List",
+  "num": 17,
+  "title": "Odd Even Linked List",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/odd-even-linked-list/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "linked-list-18",
+  "topic": "Linked List",
+  "num": 18,
+  "title": "Sort List",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/sort-list/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "linked-list-19",
+  "topic": "Linked List",
+  "num": 19,
+  "title": "Flattening A Linked List",
+  "platform": "GFG",
+  "url": "https://practice.geeksforgeeks.org/problems/flattening-a-linked-list/1",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "linked-list-20",
+  "topic": "Linked List",
+  "num": 20,
+  "title": "Reverse Nodes In K Group",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/reverse-nodes-in-k-group/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "linked-list-21",
+  "topic": "Linked List",
+  "num": 21,
+  "title": "Linked List Matrix",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/problems/linked-list-matrix/1",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "linked-list-22",
+  "topic": "Linked List",
+  "num": 22,
+  "title": "Merge K Sorted Lists",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/merge-k-sorted-lists/description/",
+  "tags": [
+   "Heap"
+  ],
+  "important": false
+ },
+ {
+  "id": "linked-list-23",
+  "topic": "Linked List",
+  "num": 23,
+  "title": "Deletion And Reverse In Linked List",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/problems/deletion-and-reverse-in-linked-list/1",
+  "tags": [
+   "new"
+  ],
+  "important": false
+ },
+ {
+  "id": "linked-list-24",
+  "topic": "Linked List",
+  "num": 24,
+  "title": "Reverse A Doubly Linked List",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/problems/reverse-a-doubly-linked-list/1",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "linked-list-25",
+  "topic": "Linked List",
+  "num": 25,
+  "title": "Find Length Of Loop",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/problems/find-length-of-loop/1",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "linked-list-26",
+  "topic": "Linked List",
+  "num": 26,
+  "title": "Delete All Occurrences Of A Given Key In A Doubly Linked List",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/problems/delete-all-occurrences-of-a-given-key-in-a-doubly-linked-list/1",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "linked-list-27",
+  "topic": "Linked List",
+  "num": 27,
+  "title": "Rotate List",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/rotate-list/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "linked-list-28",
+  "topic": "Linked List",
+  "num": 28,
+  "title": "Find Pairs With Given Sum In Doubly Linked List",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/problems/find-pairs-with-given-sum-in-doubly-linked-list/1",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "linked-list-29",
+  "topic": "Linked List",
+  "num": 29,
+  "title": "Lru Cache",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/lru-cache/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "linked-list-30",
+  "topic": "Linked List",
+  "num": 30,
+  "title": "Copy List With Random Pointer",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/copy-list-with-random-pointer/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "stacks-1",
+  "topic": "Stacks",
+  "num": 1,
+  "title": "Remove All Adjacent Duplicates In String Ii",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string-ii/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "stacks-2",
+  "topic": "Stacks",
+  "num": 2,
+  "title": "Remove All Adjacent Duplicates In String",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "stacks-3",
+  "topic": "Stacks",
+  "num": 3,
+  "title": "Daily Temperatures",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/daily-temperatures/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "stacks-4",
+  "topic": "Stacks",
+  "num": 4,
+  "title": "Next Larger Element",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/problems/next-larger-element-1587115620/1",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "stacks-5",
+  "topic": "Stacks",
+  "num": 5,
+  "title": "Previous Greater Element",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/previous-greater-element/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "stacks-6",
+  "topic": "Stacks",
+  "num": 6,
+  "title": "Smallest Number On Left",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/problems/smallest-number-on-left3403/1?itm_source=geeksforgeeks&itm_medium=article&itm_campaign=bottom_sticky_on_article",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "stacks-7",
+  "topic": "Stacks",
+  "num": 7,
+  "title": "Valid Parentheses",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/valid-parentheses/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "stacks-8",
+  "topic": "Stacks",
+  "num": 8,
+  "title": "Maximum Nesting Depth Of The Parentheses",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/maximum-nesting-depth-of-the-parentheses/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "stacks-9",
+  "topic": "Stacks",
+  "num": 9,
+  "title": "Next Greater Element I",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/next-greater-element-i/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "stacks-10",
+  "topic": "Stacks",
+  "num": 10,
+  "title": "Next Greater Element Ii",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/next-greater-element-ii/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "stacks-11",
+  "topic": "Stacks",
+  "num": 11,
+  "title": "Nearest Smaller Element",
+  "platform": "interviewbit.com",
+  "url": "https://www.interviewbit.com/problems/nearest-smaller-element/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "stacks-12",
+  "topic": "Stacks",
+  "num": 12,
+  "title": "Min Stack",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/min-stack/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "stacks-13",
+  "topic": "Stacks",
+  "num": 13,
+  "title": "Backspace String Compare",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/backspace-string-compare/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "stacks-14",
+  "topic": "Stacks",
+  "num": 14,
+  "title": "Asteroid Collision",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/asteroid-collision/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "stacks-15",
+  "topic": "Stacks",
+  "num": 15,
+  "title": "Evaluate Reverse Polish Notation",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/evaluate-reverse-polish-notation/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "stacks-16",
+  "topic": "Stacks",
+  "num": 16,
+  "title": "Sum Of Subarray Minimums",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/sum-of-subarray-minimums/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "stacks-18",
+  "topic": "Stacks",
+  "num": 18,
+  "title": "The Celebrity Problem",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/problems/the-celebrity-problem/1",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "stacks-19",
+  "topic": "Stacks",
+  "num": 19,
+  "title": "LintCode problem list",
+  "platform": "lintcode.com",
+  "url": "https://www.lintcode.com/problem/1908/?showListFe=true&page=1&problemTypeId=2&tagIds=373&ordering=-level&pageSize=50",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "stacks-20",
+  "topic": "Stacks",
+  "num": 20,
+  "title": "Remove K Digits",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/remove-k-digits/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "stacks-21",
+  "topic": "Stacks",
+  "num": 21,
+  "title": "Design A Stack With Increment Operation",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/design-a-stack-with-increment-operation/description/?envType=daily-question&envId=2024-09-30",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "stacks-22",
+  "topic": "Stacks",
+  "num": 22,
+  "title": "Stock Span Problem",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/problems/stock-span-problem-1587115621/1?itm_source=geeksforgeeks&itm_medium=article&itm_campaign=practice_card",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "stacks-23",
+  "topic": "Stacks",
+  "num": 23,
+  "title": "Online Stock Span",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/online-stock-span/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "stacks-24",
+  "topic": "Stacks",
+  "num": 24,
+  "title": "Postfix To Infix Conversion",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/problems/postfix-to-infix-conversion/1",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "stacks-25",
+  "topic": "Stacks",
+  "num": 25,
+  "title": "Largest Rectangle In Histogram",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/largest-rectangle-in-histogram/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "stacks-26",
+  "topic": "Stacks",
+  "num": 26,
+  "title": "Find The Town Judge",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/find-the-town-judge/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "stacks-27",
+  "topic": "Stacks",
+  "num": 27,
+  "title": "Basic Calculator Iv",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/basic-calculator-iv/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "queue-deque-1",
+  "topic": "Queue + Deque",
+  "num": 1,
+  "title": "Implement Queue Using Stacks",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/implement-queue-using-stacks/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "queue-deque-2",
+  "topic": "Queue + Deque",
+  "num": 2,
+  "title": "Implement Stack Using Queues",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/implement-stack-using-queues/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "queue-deque-3",
+  "topic": "Queue + Deque",
+  "num": 3,
+  "title": "Queue Using Two Stacks",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/problems/queue-using-two-stacks/1?page=1&category=Queue&sortBy=submissions",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "queue-deque-4",
+  "topic": "Queue + Deque",
+  "num": 4,
+  "title": "Design Front Middle Back Queue",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/design-front-middle-back-queue/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "queue-deque-5",
+  "topic": "Queue + Deque",
+  "num": 5,
+  "title": "First Negative Integer In Every Window Of Size K",
+  "platform": "GFG",
+  "url": "https://practice.geeksforgeeks.org/problems/first-negative-integer-in-every-window-of-size-k3345/1#",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "queue-deque-6",
+  "topic": "Queue + Deque",
+  "num": 6,
+  "title": "First Non Repeating Character In A Stream",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/problems/first-non-repeating-character-in-a-stream1216/1",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "queue-deque-7",
+  "topic": "Queue + Deque",
+  "num": 7,
+  "title": "Max Consecutive Ones Iii",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/max-consecutive-ones-iii/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "queue-deque-8",
+  "topic": "Queue + Deque",
+  "num": 8,
+  "title": "Longest K Unique Characters Substring",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/problems/longest-k-unique-characters-substring0853/1",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "queue-deque-9",
+  "topic": "Queue + Deque",
+  "num": 9,
+  "title": "Length Of The Longest Substring",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/problems/length-of-the-longest-substring3036/1",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "queue-deque-10",
+  "topic": "Queue + Deque",
+  "num": 10,
+  "title": "Rotting Oranges",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/rotting-oranges/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "queue-deque-11",
+  "topic": "Queue + Deque",
+  "num": 11,
+  "title": "Sliding Window Maximum",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/sliding-window-maximum/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "queue-deque-12",
+  "topic": "Queue + Deque",
+  "num": 12,
+  "title": "LintCode 3662",
+  "platform": "lintcode.com",
+  "url": "https://www.lintcode.com/problem/3662/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "queue-deque-13",
+  "topic": "Queue + Deque",
+  "num": 13,
+  "title": "LintCode 642",
+  "platform": "lintcode.com",
+  "url": "https://www.lintcode.com/problem/642/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "queue-deque-14",
+  "topic": "Queue + Deque",
+  "num": 14,
+  "title": "Number Of Substrings Containing All Three Characters",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/number-of-substrings-containing-all-three-characters/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "queue-deque-15",
+  "topic": "Queue + Deque",
+  "num": 15,
+  "title": "Sliding Window Minimum",
+  "platform": "codedrills.io",
+  "url": "https://codedrills.io/drills/queue/problems/sliding-window-minimum",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "queue-deque-16",
+  "topic": "Queue + Deque",
+  "num": 16,
+  "title": "Task Scheduler Ii",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/task-scheduler-ii/description/",
+  "tags": [
+   "new"
+  ],
+  "important": false
+ },
+ {
+  "id": "queue-deque-17",
+  "topic": "Queue + Deque",
+  "num": 17,
+  "title": "Minimum Size Subarray Sum",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/minimum-size-subarray-sum/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "queue-deque-18",
+  "topic": "Queue + Deque",
+  "num": 18,
+  "title": "Longest Substring Without Repeating Characters",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "hashmap-1",
+  "topic": "HashMap",
+  "num": 1,
+  "title": "Find Occurrences Of An Element In An Array",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/find-occurrences-of-an-element-in-an-array/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "hashmap-2",
+  "topic": "HashMap",
+  "num": 2,
+  "title": "Zero Sum Subarrays",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/problems/zero-sum-subarrays1825/1",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "hashmap-3",
+  "topic": "HashMap",
+  "num": 3,
+  "title": "Largest Subarray With 0 Sum",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/problems/largest-subarray-with-0-sum/1",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "hashmap-4",
+  "topic": "HashMap",
+  "num": 4,
+  "title": "Longest Sub Array With Sum K",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/problems/longest-sub-array-with-sum-k0809/1",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "hashmap-5",
+  "topic": "HashMap",
+  "num": 5,
+  "title": "Subarray Sum Equals K",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/subarray-sum-equals-k/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "hashmap-6",
+  "topic": "HashMap",
+  "num": 6,
+  "title": "Subarray Sums Divisible By K",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/subarray-sums-divisible-by-k/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "hashmap-7",
+  "topic": "HashMap",
+  "num": 7,
+  "title": "Subarray With Given Xor",
+  "platform": "interviewbit.com",
+  "url": "https://www.interviewbit.com/problems/subarray-with-given-xor/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "hashmap-8",
+  "topic": "HashMap",
+  "num": 8,
+  "title": "Group Anagrams",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/group-anagrams/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "hashmap-9",
+  "topic": "HashMap",
+  "num": 9,
+  "title": "Subarray With 0 Sum",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/problems/subarray-with-0-sum-1587115621/1?itm_source=geeksforgeeks&itm_medium=article&itm_campaign=practice_card",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "hashmap-10",
+  "topic": "HashMap",
+  "num": 10,
+  "title": "Non Repeating Character",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/problems/non-repeating-character-1587115620/1?itm_source=geeksforgeeks&itm_medium=article&itm_campaign=practice_card",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "hashmap-11",
+  "topic": "HashMap",
+  "num": 11,
+  "title": "Number Of Submatrices That Sum To Target",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/number-of-submatrices-that-sum-to-target/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "hashmap-12",
+  "topic": "HashMap",
+  "num": 12,
+  "title": "Longest Consecutive Sequence",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/longest-consecutive-sequence/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "strings-1",
+  "topic": "Strings",
+  "num": 1,
+  "title": "Palindromic Substrings",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/palindromic-substrings/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "strings-2",
+  "topic": "Strings",
+  "num": 2,
+  "title": "Reverse Words In A String Iii",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/reverse-words-in-a-string-iii/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "strings-4",
+  "topic": "Strings",
+  "num": 4,
+  "title": "Remove Characters From The First String Which Are Present In The Second String",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/remove-characters-from-the-first-string-which-are-present-in-the-second-string/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "strings-6",
+  "topic": "Strings",
+  "num": 6,
+  "title": "Last Match",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/problems/last-match1928/1",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "strings-7",
+  "topic": "Strings",
+  "num": 7,
+  "title": "Find The Index Of The First Occurrence In A String",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "strings-8",
+  "topic": "Strings",
+  "num": 8,
+  "title": "Find All Anagrams In A String",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/find-all-anagrams-in-a-string/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "binary-search-1",
+  "topic": "Binary Search",
+  "num": 1,
+  "title": "Sqrtx",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/sqrtx/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "binary-search-2",
+  "topic": "Binary Search",
+  "num": 2,
+  "title": "Find First And Last Position Of Element In Sorted Array",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "binary-search-3",
+  "topic": "Binary Search",
+  "num": 3,
+  "title": "Floor In A Sorted Array",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/problems/floor-in-a-sorted-array-1587115620/1",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "binary-search-4",
+  "topic": "Binary Search",
+  "num": 4,
+  "title": "Ceil The Floor",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/problems/ceil-the-floor2802/1",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "binary-search-5",
+  "topic": "Binary Search",
+  "num": 5,
+  "title": "Number Of Occurrence",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/problems/number-of-occurrence2259/1",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "binary-search-6",
+  "topic": "Binary Search",
+  "num": 6,
+  "title": "Search A 2d Matrix",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/search-a-2d-matrix/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "binary-search-7",
+  "topic": "Binary Search",
+  "num": 7,
+  "title": "Search A 2d Matrix Ii",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/search-a-2d-matrix-ii/",
+  "tags": [
+   "Staircase search"
+  ],
+  "important": false
+ },
+ {
+  "id": "binary-search-8",
+  "topic": "Binary Search",
+  "num": 8,
+  "title": "Row With Max 1s",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/problems/row-with-max-1s0023/1",
+  "tags": [
+   "Staircase search"
+  ],
+  "important": false
+ },
+ {
+  "id": "binary-search-9",
+  "topic": "Binary Search",
+  "num": 9,
+  "title": "Search In Rotated Sorted Array",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/search-in-rotated-sorted-array/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "binary-search-10",
+  "topic": "Binary Search",
+  "num": 10,
+  "title": "Find Minimum In Rotated Sorted Array",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "binary-search-11",
+  "topic": "Binary Search",
+  "num": 11,
+  "title": "Rotation",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/problems/rotation4723/1",
+  "tags": [
+   "kth rotation"
+  ],
+  "important": false
+ },
+ {
+  "id": "binary-search-12",
+  "topic": "Binary Search",
+  "num": 12,
+  "title": "Guess Number Higher Or Lower",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/guess-number-higher-or-lower/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "binary-search-13",
+  "topic": "Binary Search",
+  "num": 13,
+  "title": "Find Peak Element",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/find-peak-element/",
+  "tags": [
+   "Using Binary Search"
+  ],
+  "important": false
+ },
+ {
+  "id": "binary-search-14",
+  "topic": "Binary Search",
+  "num": 14,
+  "title": "Single Element In A Sorted Array",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/single-element-in-a-sorted-array/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "binary-search-15",
+  "topic": "Binary Search",
+  "num": 15,
+  "title": "The Painters Partition Problem",
+  "platform": "GFG",
+  "url": "https://practice.geeksforgeeks.org/problems/the-painters-partition-problem1535/1",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "binary-search-16",
+  "topic": "Binary Search",
+  "num": 16,
+  "title": "Aggressive Cows",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/problems/aggressive-cows/0",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "binary-search-17",
+  "topic": "Binary Search",
+  "num": 17,
+  "title": "Minimum Limit Of Balls In A Bag",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/minimum-limit-of-balls-in-a-bag/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "binary-search-18",
+  "topic": "Binary Search",
+  "num": 18,
+  "title": "Koko Eating Bananas",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/koko-eating-bananas/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "binary-search-19",
+  "topic": "Binary Search",
+  "num": 19,
+  "title": "Minimum Number Of Days To Make M Bouquets",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/minimum-number-of-days-to-make-m-bouquets/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "binary-search-20",
+  "topic": "Binary Search",
+  "num": 20,
+  "title": "Allocate Books",
+  "platform": "interviewbit.com",
+  "url": "https://www.interviewbit.com/problems/allocate-books/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "binary-search-21",
+  "topic": "Binary Search",
+  "num": 21,
+  "title": "Find The Smallest Divisor Given A Threshold",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/find-the-smallest-divisor-given-a-threshold/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "binary-search-22",
+  "topic": "Binary Search",
+  "num": 22,
+  "title": "Minimum Window Substring",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/minimum-window-substring/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "binary-search-23",
+  "topic": "Binary Search",
+  "num": 23,
+  "title": "Median Of Two Sorted Arrays",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/median-of-two-sorted-arrays/description/",
+  "tags": [
+   "Hard"
+  ],
+  "important": false
+ },
+ {
+  "id": "binary-search-24",
+  "topic": "Binary Search",
+  "num": 24,
+  "title": "K Th Element Of Two Sorted Array",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/problems/k-th-element-of-two-sorted-array1317/1",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "binary-search-25",
+  "topic": "Binary Search",
+  "num": 25,
+  "title": "Find K Closest Elements",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/find-k-closest-elements/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "binary-search-26",
+  "topic": "Binary Search",
+  "num": 26,
+  "title": "LintCode 1522",
+  "platform": "lintcode.com",
+  "url": "https://www.lintcode.com/problem/1522/",
+  "tags": [
+   "Infinite Binary search"
+  ],
+  "important": false
+ },
+ {
+  "id": "binary-search-27",
+  "topic": "Binary Search",
+  "num": 27,
+  "title": "LintCode 586",
+  "platform": "lintcode.com",
+  "url": "https://www.lintcode.com/problem/586/",
+  "tags": [
+   "Decimal Binary search"
+  ],
+  "important": false
+ },
+ {
+  "id": "maths-number-theory-1",
+  "topic": "Maths/ Number theory",
+  "num": 1,
+  "title": "Count Primes",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/count-primes/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "maths-number-theory-2",
+  "topic": "Maths/ Number theory",
+  "num": 2,
+  "title": "Divsum",
+  "platform": "spoj.com",
+  "url": "https://www.spoj.com/problems/DIVSUM/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "maths-number-theory-3",
+  "topic": "Maths/ Number theory",
+  "num": 3,
+  "title": "Four Divisors",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/four-divisors/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "maths-number-theory-4",
+  "topic": "Maths/ Number theory",
+  "num": 4,
+  "title": "Find Greatest Common Divisor Of Array",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/find-greatest-common-divisor-of-array/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "maths-number-theory-5",
+  "topic": "Maths/ Number theory",
+  "num": 5,
+  "title": "Codeforces 26/A",
+  "platform": "codeforces.com",
+  "url": "https://codeforces.com/problemset/problem/26/A",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "maths-number-theory-6",
+  "topic": "Maths/ Number theory",
+  "num": 6,
+  "title": "Codeforces 1294/C",
+  "platform": "codeforces.com",
+  "url": "https://codeforces.com/problemset/problem/1294/C",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "maths-number-theory-7",
+  "topic": "Maths/ Number theory",
+  "num": 7,
+  "title": "CSES 1617",
+  "platform": "cses.fi",
+  "url": "https://cses.fi/problemset/task/1617",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "trees-binary-bst-1",
+  "topic": "Trees (Binary + BST)",
+  "num": 1,
+  "title": "Tree Traversals Inorder Preorder And Postorder",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/tree-traversals-inorder-preorder-and-postorder/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "trees-binary-bst-2",
+  "topic": "Trees (Binary + BST)",
+  "num": 2,
+  "title": "Preorder Traversal",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/problems/preorder-traversal/1?utm_source=geeksforgeeks&utm_medium=ml_article_practice_tab&utm_campaign=article_practice_tab",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "trees-binary-bst-3",
+  "topic": "Trees (Binary + BST)",
+  "num": 3,
+  "title": "Tree traversal Iterative Pre, Post, In",
+  "platform": "Concept",
+  "url": "",
+  "tags": [
+   "Pre, Post, In"
+  ],
+  "important": false
+ },
+ {
+  "id": "trees-binary-bst-4",
+  "topic": "Trees (Binary + BST)",
+  "num": 4,
+  "title": "Level Order Tree Traversal",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/level-order-tree-traversal/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "trees-binary-bst-5",
+  "topic": "Trees (Binary + BST)",
+  "num": 5,
+  "title": "Binary Tree Zigzag Level Order Traversal",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "trees-binary-bst-6",
+  "topic": "Trees (Binary + BST)",
+  "num": 6,
+  "title": "Check For Children Sum Property In A Binary Tree",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/check-for-children-sum-property-in-a-binary-tree/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "trees-binary-bst-7",
+  "topic": "Trees (Binary + BST)",
+  "num": 7,
+  "title": "Same Tree",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/same-tree/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "trees-binary-bst-8",
+  "topic": "Trees (Binary + BST)",
+  "num": 8,
+  "title": "Symmetric Tree",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/symmetric-tree/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "trees-binary-bst-9",
+  "topic": "Trees (Binary + BST)",
+  "num": 9,
+  "title": "Write A C Program To Find The Maximum Depth Or Height Of A Tree",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/write-a-c-program-to-find-the-maximum-depth-or-height-of-a-tree/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "trees-binary-bst-10",
+  "topic": "Trees (Binary + BST)",
+  "num": 10,
+  "title": "Left View Of Binary Tree",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/problems/left-view-of-binary-tree/1",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "trees-binary-bst-11",
+  "topic": "Trees (Binary + BST)",
+  "num": 11,
+  "title": "Invert Binary Tree",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/invert-binary-tree/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "trees-binary-bst-12",
+  "topic": "Trees (Binary + BST)",
+  "num": 12,
+  "title": "Binary Tree Maximum Path Sum",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/binary-tree-maximum-path-sum/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "trees-binary-bst-13",
+  "topic": "Trees (Binary + BST)",
+  "num": 13,
+  "title": "Check For Balanced Tree",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/problems/check-for-balanced-tree/1",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "trees-binary-bst-14",
+  "topic": "Trees (Binary + BST)",
+  "num": 14,
+  "title": "Subtree Of Another Tree",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/subtree-of-another-tree/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "trees-binary-bst-15",
+  "topic": "Trees (Binary + BST)",
+  "num": 15,
+  "title": "Diameter Of Binary Tree",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/diameter-of-binary-tree/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "trees-binary-bst-16",
+  "topic": "Trees (Binary + BST)",
+  "num": 16,
+  "title": "Top View Of Binary Tree",
+  "platform": "GFG",
+  "url": "https://practice.geeksforgeeks.org/problems/top-view-of-binary-tree/1",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "trees-binary-bst-17",
+  "topic": "Trees (Binary + BST)",
+  "num": 17,
+  "title": "Lowest Common Ancestor Of A Binary Tree",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "trees-binary-bst-18",
+  "topic": "Trees (Binary + BST)",
+  "num": 18,
+  "title": "Right View Of Binary Tree",
+  "platform": "GFG",
+  "url": "https://practice.geeksforgeeks.org/problems/right-view-of-binary-tree/1",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "trees-binary-bst-19",
+  "topic": "Trees (Binary + BST)",
+  "num": 19,
+  "title": "Print All Internal Nodes Of A Binary Tree",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/print-all-internal-nodes-of-a-binary-tree/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "trees-binary-bst-20",
+  "topic": "Trees (Binary + BST)",
+  "num": 20,
+  "title": "Sum Root To Leaf Numbers",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/sum-root-to-leaf-numbers/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "trees-binary-bst-21",
+  "topic": "Trees (Binary + BST)",
+  "num": 21,
+  "title": "Range Sum Of Bst",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/range-sum-of-bst/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "trees-binary-bst-22",
+  "topic": "Trees (Binary + BST)",
+  "num": 22,
+  "title": "Minimum Absolute Difference In Bst",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/minimum-absolute-difference-in-bst/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "trees-binary-bst-23",
+  "topic": "Trees (Binary + BST)",
+  "num": 23,
+  "title": "Kth Smallest Element In A Bst",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/kth-smallest-element-in-a-bst/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "trees-binary-bst-24",
+  "topic": "Trees (Binary + BST)",
+  "num": 24,
+  "title": "Construct Binary Tree From Preorder And Inorder Traversal",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "trees-binary-bst-25",
+  "topic": "Trees (Binary + BST)",
+  "num": 25,
+  "title": "Pseudo Palindromic Paths In A Binary Tree",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/pseudo-palindromic-paths-in-a-binary-tree/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "trees-binary-bst-26",
+  "topic": "Trees (Binary + BST)",
+  "num": 26,
+  "title": "Binary Search Tree Iterator",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/binary-search-tree-iterator/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "trees-binary-bst-27",
+  "topic": "Trees (Binary + BST)",
+  "num": 27,
+  "title": "Two Sum Iv Input Is A Bst",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/two-sum-iv-input-is-a-bst/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "trees-binary-bst-28",
+  "topic": "Trees (Binary + BST)",
+  "num": 28,
+  "title": "All Nodes Distance K In Binary Tree",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/all-nodes-distance-k-in-binary-tree/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "trees-binary-bst-29",
+  "topic": "Trees (Binary + BST)",
+  "num": 29,
+  "title": "Unique Binary Search Trees",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/unique-binary-search-trees/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "trees-binary-bst-30",
+  "topic": "Trees (Binary + BST)",
+  "num": 30,
+  "title": "N Ary Tree Preorder Traversal",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/n-ary-tree-preorder-traversal/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "trees-binary-bst-31",
+  "topic": "Trees (Binary + BST)",
+  "num": 31,
+  "title": "N Ary Tree Postorder Traversal",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/n-ary-tree-postorder-traversal/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "trees-binary-bst-32",
+  "topic": "Trees (Binary + BST)",
+  "num": 32,
+  "title": "Average Of Levels In Binary Tree",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/average-of-levels-in-binary-tree/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "trees-binary-bst-33",
+  "topic": "Trees (Binary + BST)",
+  "num": 33,
+  "title": "Print A Binary Tree In Vertical Order",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/problems/print-a-binary-tree-in-vertical-order/1?utm_source=geeksforgeeks&utm_medium=ml_article_practice_tab&utm_campaign=article_practice_tab",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "trees-binary-bst-34",
+  "topic": "Trees (Binary + BST)",
+  "num": 34,
+  "title": "Lowest Common Ancestor Of A Binary Search Tree",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "trees-binary-bst-35",
+  "topic": "Trees (Binary + BST)",
+  "num": 35,
+  "title": "Validate Binary Search Tree",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/validate-binary-search-tree/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "trees-binary-bst-36",
+  "topic": "Trees (Binary + BST)",
+  "num": 36,
+  "title": "Morris Traversal O 1 Inorder",
+  "platform": "Concept",
+  "url": "",
+  "tags": [
+   "1"
+  ],
+  "important": false
+ },
+ {
+  "id": "bit-manipulation-1",
+  "topic": "BIT Manipulation",
+  "num": 1,
+  "title": "Single Number",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/single-number/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "bit-manipulation-2",
+  "topic": "BIT Manipulation",
+  "num": 2,
+  "title": "Decode Xored Array",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/decode-xored-array/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "bit-manipulation-3",
+  "topic": "BIT Manipulation",
+  "num": 3,
+  "title": "Bits Basic Operations",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/problems/bits-basic-operations/1",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "bit-manipulation-4",
+  "topic": "BIT Manipulation",
+  "num": 4,
+  "title": "Check If A Number Is Odd Or Even Using Bitwise Operators",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/check-if-a-number-is-odd-or-even-using-bitwise-operators/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "bit-manipulation-5",
+  "topic": "BIT Manipulation",
+  "num": 5,
+  "title": "Sort Integers By The Number Of 1 Bits",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/sort-integers-by-the-number-of-1-bits/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "bit-manipulation-6",
+  "topic": "BIT Manipulation",
+  "num": 6,
+  "title": "Single Number Ii",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/single-number-ii/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "bit-manipulation-7",
+  "topic": "BIT Manipulation",
+  "num": 7,
+  "title": "Find First Repeated Character",
+  "platform": "GFG",
+  "url": "https://practice.geeksforgeeks.org/problems/find-first-repeated-character4108/1",
+  "tags": [
+   "Must try"
+  ],
+  "important": false
+ },
+ {
+  "id": "bit-manipulation-8",
+  "topic": "BIT Manipulation",
+  "num": 8,
+  "title": "Counting Bits",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/counting-bits/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "bit-manipulation-9",
+  "topic": "BIT Manipulation",
+  "num": 9,
+  "title": "Find The Duplicate Number",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/find-the-duplicate-number/description/",
+  "tags": [
+   "Tricky"
+  ],
+  "important": false
+ },
+ {
+  "id": "bit-manipulation-10",
+  "topic": "BIT Manipulation",
+  "num": 10,
+  "title": "Gray Code",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/gray-code/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "bit-manipulation-11",
+  "topic": "BIT Manipulation",
+  "num": 11,
+  "title": "Convert A Number To Hexadecimal",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/convert-a-number-to-hexadecimal/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "bit-manipulation-12",
+  "topic": "BIT Manipulation",
+  "num": 12,
+  "title": "Base 7",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/base-7/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "bit-manipulation-13",
+  "topic": "BIT Manipulation",
+  "num": 13,
+  "title": "Minimum Bit Flips To Convert Number",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/minimum-bit-flips-to-convert-number/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "bit-manipulation-14",
+  "topic": "BIT Manipulation",
+  "num": 14,
+  "title": "Finding The Numbers",
+  "platform": "GFG",
+  "url": "https://practice.geeksforgeeks.org/problems/finding-the-numbers0215/1",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "bit-manipulation-15",
+  "topic": "BIT Manipulation",
+  "num": 15,
+  "title": "Set Bits",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/problems/set-bits0143/1?utm_source=geeksforgeeks&utm_medium=article_practice_tab&utm_campaign=article_practice_tab",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "bit-manipulation-17",
+  "topic": "BIT Manipulation",
+  "num": 17,
+  "title": "CSES 1628",
+  "platform": "cses.fi",
+  "url": "https://cses.fi/problemset/task/1628",
+  "tags": [
+   "Meet in the middle technique"
+  ],
+  "important": false
+ },
+ {
+  "id": "bit-manipulation-18",
+  "topic": "BIT Manipulation",
+  "num": 18,
+  "title": "Subsums",
+  "platform": "spoj.com",
+  "url": "https://www.spoj.com/problems/SUBSUMS/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "bit-manipulation-19",
+  "topic": "BIT Manipulation",
+  "num": 19,
+  "title": "Codeforces 1006/F",
+  "platform": "codeforces.com",
+  "url": "https://codeforces.com/problemset/problem/1006/F",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "greedy-1",
+  "topic": "Greedy",
+  "num": 1,
+  "title": "Activity Selection",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/problems/activity-selection-1587115620/1",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "greedy-2",
+  "topic": "Greedy",
+  "num": 2,
+  "title": "Busyman",
+  "platform": "spoj.com",
+  "url": "https://www.spoj.com/problems/BUSYMAN/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "greedy-3",
+  "topic": "Greedy",
+  "num": 3,
+  "title": "N Meetings In One Room",
+  "platform": "GFG",
+  "url": "https://practice.geeksforgeeks.org/problems/n-meetings-in-one-room-1587115620/1",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "greedy-4",
+  "topic": "Greedy",
+  "num": 4,
+  "title": "Meeting Rooms",
+  "platform": "interviewbit.com",
+  "url": "https://www.interviewbit.com/problems/meeting-rooms/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "greedy-5",
+  "topic": "Greedy",
+  "num": 5,
+  "title": "LintCode 920",
+  "platform": "lintcode.com",
+  "url": "https://www.lintcode.com/problem/920/",
+  "tags": [
+   "meeting room - 1"
+  ],
+  "important": false
+ },
+ {
+  "id": "greedy-6",
+  "topic": "Greedy",
+  "num": 6,
+  "title": "LintCode 919",
+  "platform": "lintcode.com",
+  "url": "https://www.lintcode.com/problem/919/",
+  "tags": [
+   "meeting room - 2"
+  ],
+  "important": false
+ },
+ {
+  "id": "greedy-7",
+  "topic": "Greedy",
+  "num": 7,
+  "title": "Minimum Platforms",
+  "platform": "GFG",
+  "url": "https://practice.geeksforgeeks.org/problems/minimum-platforms-1587115620/1",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "greedy-8",
+  "topic": "Greedy",
+  "num": 8,
+  "title": "Job Sequencing Problem",
+  "platform": "GFG",
+  "url": "https://practice.geeksforgeeks.org/problems/job-sequencing-problem-1587115620/1#",
+  "tags": [
+   "new"
+  ],
+  "important": false
+ },
+ {
+  "id": "greedy-9",
+  "topic": "Greedy",
+  "num": 9,
+  "title": "Max Chunks To Make Sorted",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/max-chunks-to-make-sorted/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "greedy-11",
+  "topic": "Greedy",
+  "num": 11,
+  "title": "Maximum Performance Of A Team",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/maximum-performance-of-a-team/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "dp-1",
+  "topic": "DP",
+  "num": 1,
+  "title": "Max Sum Without Adjacents",
+  "platform": "GFG",
+  "url": "https://practice.geeksforgeeks.org/problems/max-sum-without-adjacents2430/1",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "dp-2",
+  "topic": "DP",
+  "num": 2,
+  "title": "CSES 1068",
+  "platform": "cses.fi",
+  "url": "https://cses.fi/problemset/task/1068",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "dp-3",
+  "topic": "DP",
+  "num": 3,
+  "title": "Min Cost Climbing Stairs",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/min-cost-climbing-stairs/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "dp-4",
+  "topic": "DP",
+  "num": 4,
+  "title": "Climbing Stairs",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/climbing-stairs/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "dp-5",
+  "topic": "DP",
+  "num": 5,
+  "title": "House Robber",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/house-robber/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "dp-6",
+  "topic": "DP",
+  "num": 6,
+  "title": "Mst1",
+  "platform": "spoj.com",
+  "url": "https://www.spoj.com/problems/MST1/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "dp-7",
+  "topic": "DP",
+  "num": 7,
+  "title": "Unique Paths",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/unique-paths/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "dp-8",
+  "topic": "DP",
+  "num": 8,
+  "title": "Partition Equal Subset Sum",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/partition-equal-subset-sum/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "dp-9",
+  "topic": "DP",
+  "num": 9,
+  "title": "Unique Paths Ii",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/unique-paths-ii/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "dp-10",
+  "topic": "DP",
+  "num": 10,
+  "title": "Minimum Path Sum",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/minimum-path-sum/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "dp-11",
+  "topic": "DP",
+  "num": 11,
+  "title": "Target Sum",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/target-sum/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "dp-12",
+  "topic": "DP",
+  "num": 12,
+  "title": "Coin Change",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/coin-change/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "dp-13",
+  "topic": "DP",
+  "num": 13,
+  "title": "Longest Increasing Subsequence",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/longest-increasing-subsequence/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "dp-14",
+  "topic": "DP",
+  "num": 14,
+  "title": "LIS 2 Using Binary search",
+  "platform": "cp-algorithms.com",
+  "url": "https://cp-algorithms.com/sequences/longest_increasing_subsequence.html",
+  "tags": [
+   "Using Binary search"
+  ],
+  "important": false
+ },
+ {
+  "id": "dp-15",
+  "topic": "DP",
+  "num": 15,
+  "title": "CSES 1140",
+  "platform": "cses.fi",
+  "url": "https://cses.fi/problemset/task/1140/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "dp-16",
+  "topic": "DP",
+  "num": 16,
+  "title": "Longest Common Subsequence",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/longest-common-subsequence/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "dp-17",
+  "topic": "DP",
+  "num": 17,
+  "title": "Printing Longest Common Subsequence",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/printing-longest-common-subsequence/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "dp-18",
+  "topic": "DP",
+  "num": 18,
+  "title": "Maximum Height By Stacking Cuboids",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/maximum-height-by-stacking-cuboids/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "dp-19",
+  "topic": "DP",
+  "num": 19,
+  "title": "Rod Cutting",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/problems/rod-cutting0840/1",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "dp-20",
+  "topic": "DP",
+  "num": 20,
+  "title": "Longest Palindromic Subsequence",
+  "platform": "interviewbit.com",
+  "url": "https://www.interviewbit.com/problems/longest-palindromic-subsequence/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "dp-21",
+  "topic": "DP",
+  "num": 21,
+  "title": "Interleaving String",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/interleaving-string/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "dp-22",
+  "topic": "DP",
+  "num": 22,
+  "title": "Decode Ways",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/decode-ways/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "dp-23",
+  "topic": "DP",
+  "num": 23,
+  "title": "Matrix Chain Multiplication",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/problems/matrix-chain-multiplication0303/1",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "dp-24",
+  "topic": "DP",
+  "num": 24,
+  "title": "Boolean Parenthesization",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/problems/boolean-parenthesization5610/1",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "dp-25",
+  "topic": "DP",
+  "num": 25,
+  "title": "Palindrome Partitioning Ii",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/palindrome-partitioning-ii/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "dp-26",
+  "topic": "DP",
+  "num": 26,
+  "title": "Best Time To Buy And Sell Stock Iv",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iv/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "dp-27",
+  "topic": "DP",
+  "num": 27,
+  "title": "Longest Palindrome Substring Set 1",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/longest-palindrome-substring-set-1/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "dp-28",
+  "topic": "DP",
+  "num": 28,
+  "title": "Shortest Common Supersequence",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/shortest-common-supersequence/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "dp-29",
+  "topic": "DP",
+  "num": 29,
+  "title": "Count Square Submatrices With All Ones",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/count-square-submatrices-with-all-ones/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "dp-30",
+  "topic": "DP",
+  "num": 30,
+  "title": "DP with space optimization",
+  "platform": "Concept",
+  "url": "",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "dp-31",
+  "topic": "DP",
+  "num": 31,
+  "title": "0 1 Knapsack Problem",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/problems/0-1-knapsack-problem0945/1?utm_source=geeksforgeeks&utm_medium=article_practice_tab&utm_campaign=article_practice_tab",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "dp-32",
+  "topic": "DP",
+  "num": 32,
+  "title": "Range Sum Query 2d Immutable",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/range-sum-query-2d-immutable/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "dp-34",
+  "topic": "DP",
+  "num": 34,
+  "title": "Wildcard Matching",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/wildcard-matching/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "dp-35",
+  "topic": "DP",
+  "num": 35,
+  "title": "Largest Divisible Subset",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/largest-divisible-subset/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "heaps-1",
+  "topic": "Heaps",
+  "num": 1,
+  "title": "Does Array Represent Heap",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/problems/does-array-represent-heap4345/1",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "heaps-3",
+  "topic": "Heaps",
+  "num": 3,
+  "title": "Top K Frequent Elements",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/top-k-frequent-elements/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "heaps-4",
+  "topic": "Heaps",
+  "num": 4,
+  "title": "Top K Frequent Words",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/top-k-frequent-words/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "heaps-5",
+  "topic": "Heaps",
+  "num": 5,
+  "title": "K Closest Points To Origin",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/k-closest-points-to-origin/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "heaps-6",
+  "topic": "Heaps",
+  "num": 6,
+  "title": "Maximum Sum Combinations",
+  "platform": "interviewbit.com",
+  "url": "https://www.interviewbit.com/problems/maximum-sum-combinations/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "heaps-7",
+  "topic": "Heaps",
+  "num": 7,
+  "title": "Merge K Sorted Arrays",
+  "platform": "GFG",
+  "url": "https://practice.geeksforgeeks.org/problems/merge-k-sorted-arrays/1",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "heaps-8",
+  "topic": "Heaps",
+  "num": 8,
+  "title": "Merge K Sorted Linked Lists",
+  "platform": "GFG",
+  "url": "https://practice.geeksforgeeks.org/problems/merge-k-sorted-linked-lists/1",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "heaps-9",
+  "topic": "Heaps",
+  "num": 9,
+  "title": "Minimum Cost Of Ropes",
+  "platform": "GFG",
+  "url": "https://practice.geeksforgeeks.org/problems/minimum-cost-of-ropes-1587115620/1",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "heaps-10",
+  "topic": "Heaps",
+  "num": 10,
+  "title": "Maximum Score From Removing Stones",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/maximum-score-from-removing-stones/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "heaps-11",
+  "topic": "Heaps",
+  "num": 11,
+  "title": "Task Scheduler",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/task-scheduler/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "heaps-12",
+  "topic": "Heaps",
+  "num": 12,
+  "title": "Hand Of Straights",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/hand-of-straights/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "heaps-13",
+  "topic": "Heaps",
+  "num": 13,
+  "title": "Find Median From Data Stream",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/find-median-from-data-stream/",
+  "tags": [
+   "Hard"
+  ],
+  "important": false
+ },
+ {
+  "id": "heaps-15",
+  "topic": "Heaps",
+  "num": 15,
+  "title": "Priority queue custom comparator We do it via operator overloading with class",
+  "platform": "Concept",
+  "url": "",
+  "tags": [
+   "We do it via operator overloading with class"
+  ],
+  "important": false
+ },
+ {
+  "id": "trie-1",
+  "topic": "Trie",
+  "num": 1,
+  "title": "Implement Trie Prefix Tree",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/implement-trie-prefix-tree/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "trie-2",
+  "topic": "Trie",
+  "num": 2,
+  "title": "Find The Length Of The Longest Common Prefix",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/find-the-length-of-the-longest-common-prefix/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "trie-3",
+  "topic": "Trie",
+  "num": 3,
+  "title": "Subxor",
+  "platform": "spoj.com",
+  "url": "https://www.spoj.com/problems/SUBXOR/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "trie-4",
+  "topic": "Trie",
+  "num": 4,
+  "title": "Maximum Xor Of Two Numbers In An Array",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/maximum-xor-of-two-numbers-in-an-array/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "trie-5",
+  "topic": "Trie",
+  "num": 5,
+  "title": "Maximum Xor With An Element From Array",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/maximum-xor-with-an-element-from-array/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "dsu-1",
+  "topic": "DSU",
+  "num": 1,
+  "title": "Clflarr",
+  "platform": "spoj.com",
+  "url": "https://www.spoj.com/problems/CLFLARR/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "dsu-2",
+  "topic": "DSU",
+  "num": 2,
+  "title": "Redundant Connection",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/redundant-connection/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "dsu-3",
+  "topic": "DSU",
+  "num": 3,
+  "title": "Accounts Merge",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/accounts-merge/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "graphs-1",
+  "topic": "Graphs",
+  "num": 1,
+  "title": "Depth First Traversal For A Graph",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/problems/depth-first-traversal-for-a-graph/1",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "graphs-2",
+  "topic": "Graphs",
+  "num": 2,
+  "title": "Bfs Traversal Of Graph",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/problems/bfs-traversal-of-graph/1",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "graphs-3",
+  "topic": "Graphs",
+  "num": 3,
+  "title": "Number Of Provinces",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/number-of-provinces/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "graphs-4",
+  "topic": "Graphs",
+  "num": 4,
+  "title": "Find If Path Exists In Graph",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/find-if-path-exists-in-graph/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "graphs-6",
+  "topic": "Graphs",
+  "num": 6,
+  "title": "Flood Fill",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/flood-fill/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "graphs-7",
+  "topic": "Graphs",
+  "num": 7,
+  "title": "Snakes And Ladders",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/snakes-and-ladders/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "graphs-8",
+  "topic": "Graphs",
+  "num": 8,
+  "title": "Nakanj",
+  "platform": "spoj.com",
+  "url": "https://www.spoj.com/problems/NAKANJ/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "graphs-9",
+  "topic": "Graphs",
+  "num": 9,
+  "title": "Detect Cycle In An Undirected Graph",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/problems/detect-cycle-in-an-undirected-graph/1",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "graphs-10",
+  "topic": "Graphs",
+  "num": 10,
+  "title": "Detect Cycle In A Directed Graph",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/problems/detect-cycle-in-a-directed-graph/1",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "graphs-11",
+  "topic": "Graphs",
+  "num": 11,
+  "title": "01 Matrix",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/01-matrix/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "graphs-12",
+  "topic": "Graphs",
+  "num": 12,
+  "title": "Keys And Rooms",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/keys-and-rooms/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "graphs-13",
+  "topic": "Graphs",
+  "num": 13,
+  "title": "Surrounded Regions",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/surrounded-regions/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "graphs-14",
+  "topic": "Graphs",
+  "num": 14,
+  "title": "Number Of Enclaves",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/number-of-enclaves/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "graphs-15",
+  "topic": "Graphs",
+  "num": 15,
+  "title": "Word Ladder",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/word-ladder/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "graphs-16",
+  "topic": "Graphs",
+  "num": 16,
+  "title": "Number Of Islands",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/number-of-islands/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "graphs-17",
+  "topic": "Graphs",
+  "num": 17,
+  "title": "Word Ladder Ii",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/word-ladder-ii/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "graphs-18",
+  "topic": "Graphs",
+  "num": 18,
+  "title": "Evaluate Division",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/evaluate-division/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "graphs-19",
+  "topic": "Graphs",
+  "num": 19,
+  "title": "Is Graph Bipartite",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/is-graph-bipartite/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "graphs-20",
+  "topic": "Graphs",
+  "num": 20,
+  "title": "LintCode 3663",
+  "platform": "lintcode.com",
+  "url": "https://www.lintcode.com/problem/3663/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "graphs-21",
+  "topic": "Graphs",
+  "num": 21,
+  "title": "Course Schedule Ii",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/course-schedule-ii/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "graphs-22",
+  "topic": "Graphs",
+  "num": 22,
+  "title": "2017 11 10 711 Number Of Distinct Islands Ii",
+  "platform": "LeetCode",
+  "url": "https://leetcode.ca/2017-11-10-711-Number-of-Distinct-Islands-II/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "graphs-23",
+  "topic": "Graphs",
+  "num": 23,
+  "title": "Topological Sort",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/problems/topological-sort/1",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "graphs-24",
+  "topic": "Graphs",
+  "num": 24,
+  "title": "Find Eventual Safe States",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/find-eventual-safe-states/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "graphs-25",
+  "topic": "Graphs",
+  "num": 25,
+  "title": "leetcode.ca",
+  "platform": "LeetCode",
+  "url": "https://leetcode.ca/all/269.html",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "graphs-26",
+  "topic": "Graphs",
+  "num": 26,
+  "title": "Shortest Path In Undirected Graph Having Unit Distance",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/problems/shortest-path-in-undirected-graph-having-unit-distance/1",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "graphs-27",
+  "topic": "Graphs",
+  "num": 27,
+  "title": "Shortest Path In Undirected Graph",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/problems/shortest-path-in-undirected-graph/1",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "graphs-28",
+  "topic": "Graphs",
+  "num": 28,
+  "title": "Implementing Dijkstra Set 1 Adjacency Matrix",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/problems/implementing-dijkstra-set-1-adjacency-matrix/1",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "graphs-29",
+  "topic": "Graphs",
+  "num": 29,
+  "title": "Course Schedule",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/course-schedule/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "graphs-31",
+  "topic": "Graphs",
+  "num": 31,
+  "title": "Clone Graph",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/clone-graph/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "graphs-32",
+  "topic": "Graphs",
+  "num": 32,
+  "title": "Distance From The Source Bellman Ford Algorithm",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/problems/distance-from-the-source-bellman-ford-algorithm/1",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "graphs-33",
+  "topic": "Graphs",
+  "num": 33,
+  "title": "Implementing Floyd Warshall",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/problems/implementing-floyd-warshall2042/1",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "graphs-34",
+  "topic": "Graphs",
+  "num": 34,
+  "title": "Shortest Path In Binary Matrix",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/shortest-path-in-binary-matrix/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "graphs-35",
+  "topic": "Graphs",
+  "num": 35,
+  "title": "Path With Minimum Effort",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/path-with-minimum-effort/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "graphs-36",
+  "topic": "Graphs",
+  "num": 36,
+  "title": "Cheapest Flights Within K Stops",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/cheapest-flights-within-k-stops/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "graphs-37",
+  "topic": "Graphs",
+  "num": 37,
+  "title": "Minimum Multiplications To Reach End",
+  "platform": "GFG",
+  "url": "https://www.geeksforgeeks.org/problems/minimum-multiplications-to-reach-end/1",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "graphs-38",
+  "topic": "Graphs",
+  "num": 38,
+  "title": "Champagne Tower",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/champagne-tower/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "graphs-39",
+  "topic": "Graphs",
+  "num": 39,
+  "title": "Implementing Dijkstra Set 1 Adjacency Matrix",
+  "platform": "GFG",
+  "url": "https://practice.geeksforgeeks.org/problems/implementing-dijkstra-set-1-adjacency-matrix/1",
+  "tags": [
+   "Weighted graph"
+  ],
+  "important": false
+ },
+ {
+  "id": "graphs-40",
+  "topic": "Graphs",
+  "num": 40,
+  "title": "Travelling Salesman Problem DP + BITMASK + Graph",
+  "platform": "Concept",
+  "url": "",
+  "tags": [
+   "DP + BITMASK + Graph"
+  ],
+  "important": false
+ },
+ {
+  "id": "graphs-41",
+  "topic": "Graphs",
+  "num": 41,
+  "title": "Minimum Cost Path",
+  "platform": "GFG",
+  "url": "https://practice.geeksforgeeks.org/problems/minimum-cost-path3833/1",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "graphs-42",
+  "topic": "Graphs",
+  "num": 42,
+  "title": "Number Of Ways To Arrive At Destination",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/number-of-ways-to-arrive-at-destination/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "graphs-43",
+  "topic": "Graphs",
+  "num": 43,
+  "title": "Network Delay Time",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/network-delay-time/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "graphs-45",
+  "topic": "Graphs",
+  "num": 45,
+  "title": "Reconstruct Itinerary",
+  "platform": "LeetCode",
+  "url": "https://leetcode.com/problems/reconstruct-itinerary/description/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "segment-tree-bit-tree-fenwick-tree-1",
+  "topic": "Segment Tree / BIT Tree(Fenwick Tree)",
+  "num": 1,
+  "title": "CSES 1648",
+  "platform": "cses.fi",
+  "url": "https://cses.fi/problemset/task/1648/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "segment-tree-bit-tree-fenwick-tree-2",
+  "topic": "Segment Tree / BIT Tree(Fenwick Tree)",
+  "num": 2,
+  "title": "CSES 1649",
+  "platform": "cses.fi",
+  "url": "https://cses.fi/problemset/task/1649/",
+  "tags": [],
+  "important": false
+ },
+ {
+  "id": "segment-tree-bit-tree-fenwick-tree-3",
+  "topic": "Segment Tree / BIT Tree(Fenwick Tree)",
+  "num": 3,
+  "title": "CSES 1651",
+  "platform": "cses.fi",
+  "url": "https://cses.fi/problemset/task/1651",
+  "tags": [],
+  "important": false
+ }
+]
